@@ -1,0 +1,1 @@
+$(function(){$('#searchInput').on('keyup',function(){let v=$(this).val().toLowerCase();$('.searchable').each(function(){$(this).toggle($(this).text().toLowerCase().indexOf(v)>-1)})})})
